@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean, responsive personal portfolio website for a student and beginner web developer.">
+  <title>Prince Raj | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">PR<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact me ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> STUDENT · ASPIRING WEB DEVELOPER</p>
+        <h1>Hi, I'm <span class="accent">Prince Raj.</span><br>I build for the web.</h1>
+        <p class="hero-text">I'm learning to turn ideas into simple, useful, and accessible digital experiences. This is my little corner of the internet.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button secondary" href="#contact">Let's connect</a>
+        </div>
+        <p class="small-note">Currently learning HTML, CSS & JavaScript.</p>
+      </div>
+      <div class="hero-card" aria-label="Decorative introduction card">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-top"><i></i><i></i><i></i><span>hello-world.js</span></div>
+          <pre><code><b>const</b> developer = {
+  name: <em>"Prince Raj"</em>,
+  passion: <em>"Building things"</em>,
+  learning: [
+    <em>"HTML"</em>,
+    <em>"CSS"</em>,
+    <em>"JavaScript"</em>
+  ],
+  available: <b>true</b>
+};</code></pre>
+        </div>
+        <div class="floating-tag">✦ Learning by building</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me<span class="accent">.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">Curious mind. Beginner developer. Always ready to learn something new.</p>
+        <div><p>I'm a student exploring web development and technology. I enjoy learning how websites work, experimenting with design, and solving problems one step at a time.</p><p>This portfolio is an early project in my learning journey. I'll keep updating it as I build more things and gain experience.</p></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / SKILLS</p><h2>Tools I'm learning<span class="accent">.</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon">⌘</span><h3>HTML5</h3><p>Building clear, semantic page structure.</p><span class="level">BEGINNER</span></article>
+          <article class="skill-card"><span class="skill-icon">✳</span><h3>CSS3</h3><p>Creating layouts, colors, and responsive designs.</p><span class="level">BEGINNER</span></article>
+          <article class="skill-card"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Adding interaction and useful behavior.</p><span class="level">LEARNING</span></article>
+          <article class="skill-card"><span class="skill-icon">⑂</span><h3>Git & GitHub</h3><p>Tracking changes and sharing my code.</p><span class="level">LEARNING</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / PROJECTS</p><h2>Things I'm building<span class="accent">.</span></h2></div>
+      <article class="project-card">
+        <div class="project-number">01</div>
+        <div class="project-info"><p class="eyebrow">FIRST PORTFOLIO PROJECT</p><h3>Personal Portfolio Website</h3><p>A responsive website to introduce myself, share the skills I'm learning, and showcase future projects. Built with HTML, CSS, and JavaScript.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        <span class="project-arrow">↗</span>
+      </article>
+      <p class="small-note">More projects will be added here as I continue learning.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">04 / CONTACT</p><h2>Have an idea?<br><span class="accent">Let's talk.</span></h2><p class="contact-copy">I'm open to learning, collaboration, and connecting with other people who enjoy building things.</p><a class="email-link" href="mailto:rajprince3012@gmail.com">rajprince3012@gmail.com ↗</a></div>
+        <form class="contact-form" id="contact-form">
+          <label for="visitor-name">Your name</label><input id="visitor-name" name="name" type="text" placeholder="Jane Doe" required>
+          <label for="visitor-email">Your email</label><input id="visitor-email" name="email" type="email" placeholder="jane@example.com" required>
+          <label for="visitor-message">Message</label><textarea id="visitor-message" name="message" rows="4" placeholder="Hello!" required></textarea>
+          <button class="button primary" type="submit">Prepare email ↗</button>
+          <p class="form-note" id="form-note" aria-live="polite">This demo opens your email app; it does not store messages.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">PR<span>.</span></a><p>Designed & built while learning. © <span id="year"></span> Prince Raj</p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
