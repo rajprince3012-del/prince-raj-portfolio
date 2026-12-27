@@ -5,12 +5,15 @@ menuButton.addEventListener("click", () => {
   const isOpen = navLinks.classList.toggle("open");
   menuButton.setAttribute("aria-expanded", String(isOpen));
   menuButton.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+  menuButton.textContent = isOpen ? "×" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach((link) => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("open");
     menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation");
+    menuButton.textContent = "☰";
   });
 });
 
@@ -25,6 +28,6 @@ document.querySelector("#contact-form").addEventListener("submit", (event) => {
   const subject = encodeURIComponent(`Portfolio message from ${name}`);
   const body = encodeURIComponent(`${message}\n\nFrom: ${name}\nEmail: ${email}`);
   document.querySelector("#form-note").textContent =
-    "Your email app should open with the message prepared. Add your real email address in the HTML first.";
+    "Your email app should open with the message prepared. Review it and press Send.";
   window.location.href = `mailto:rajprince3012@gmail.com?subject=${subject}&body=${body}`;
 });
